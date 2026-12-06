@@ -146,7 +146,7 @@ Security tooling that pulls in a dependency tree cannot be audited quickly and b
 python3 -m unittest discover -s tests -t . -v
 ```
 
-44 tests: pattern and entropy rules, the `.gitignore` matcher, tree/staged/history scanning against real temporary git repos, the baseline, the hook installer, and the CLI contract including exit codes and SARIF. CI runs them on Linux, macOS and Windows across Python 3.8, 3.10 and 3.12.
+44 tests: pattern and entropy rules, the `.gitignore` matcher, tree/staged/history scanning against real temporary git repos, the baseline, the hook installer, and the CLI contract including exit codes and SARIF. CI runs them on Linux, macOS and Windows across Python 3.10 and 3.12.
 
 ## License
 
