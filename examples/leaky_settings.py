@@ -1,0 +1,10 @@
+# A settings file that should never be committed as it is.
+DEBUG = True
+
+AWS_ACCESS_KEY_ID = "AKIAZ7XQ4RT9LMN2P5VW"
+GITHUB_TOKEN = "ghp_4fJ8kLm2Np5Qr7St9Uv1Wx3Yz6Ab8Cd0Ef2G"
+SERVICE_JWT = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U"
+WEBHOOK_SIGNING_KEY = "a8Fk2LmQ9zXp4Rt7W1"
+
+DATABASE_URL = "postgresql://app:${DB_PASSWORD}@localhost:5432/app"
+SESSION_SECRET = "${SESSION_SECRET}"

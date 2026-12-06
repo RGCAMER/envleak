@@ -1,0 +1,6 @@
+# envleak baseline. Each line is a fingerprint of a finding the team has accepted.
+# Regenerate with: envleak --update-baseline
+1ca585c90c27ff12
+339bd16e436696f4
+8f303b38a3befe2d
+e95212f1a22118d4
